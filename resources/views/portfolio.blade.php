@@ -15,15 +15,8 @@
         </div>
     </div>
     <div class="hero-graphic">
-        <div class="glass-sphere-container">
-            <div class="glass-sphere-inner">
-                <span class="sphere-code">&lt;Code /&gt;</span>
-                <p style="font-size: 0.85rem; font-weight: 600; color: var(--text-secondary);"></p>
-                <div style="margin-top: 15px; font-family: monospace; font-size: 0.75rem; color: var(--text-muted);">
-                    <div>$portfolio->status = 'Active';</div>
-                    <div>$portfolio->render();</div>
-                </div>
-            </div>
+        <div class="glass-sphere-container" style="overflow: hidden; padding: 5px;">
+            <img src="{{ asset('images/logo.jpg') }}" alt="Developer Logo" style="width: 100%; height: 100%; object-fit: cover; border-radius: 50%;">
         </div>
     </div>
 </section>
@@ -164,7 +157,7 @@
             </div>
         @empty
             <div style="grid-column: 1/-1; text-align: center; padding: 40px;" class="glass-card">
-                <p>Trov ka Develop tt pong dor</p>
+                <p>មិនទាន់មានគម្រោងស្នាដៃត្រូវបានបញ្ចូលនៅឡើយទេ។</p>
             </div>
         @endforelse
     </div>
